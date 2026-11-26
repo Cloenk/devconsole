@@ -1,0 +1,12 @@
+[gd_resource type="Theme" format=3 uid="uid://bso8nb0ihyilr"]
+
+[ext_resource type="StyleBox" uid="uid://cl0rnu7l5ixrg" path="res://addons/dev_console/console/styling/default_panel_theme.tres" id="1_ht4ha"]
+[ext_resource type="StyleBox" uid="uid://bvioec706l40b" path="res://addons/dev_console/console/styling/default_rich_text_label_theme.tres" id="2_34sjp"]
+
+[resource]
+LineEdit/styles/focus = ExtResource("2_34sjp")
+LineEdit/styles/normal = ExtResource("2_34sjp")
+LineEdit/styles/read_only = null
+Panel/styles/panel = ExtResource("1_ht4ha")
+RichTextLabel/styles/focus = ExtResource("2_34sjp")
+RichTextLabel/styles/normal = ExtResource("2_34sjp")
